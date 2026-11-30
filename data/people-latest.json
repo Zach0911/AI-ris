@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:01:28+08:00",
+  "updatedAt": "2026-12-01T07:02:46+08:00",
   "marketDataSource": "finance-all-in-one primary; Nasdaq historical daily close fallback",
   "financeFallbacks": {
     "AAPL": "finance-all-in-one skipped or not installed",
