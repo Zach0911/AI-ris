@@ -1,48 +1,43 @@
 export const agentData = {
   "agent": {
     "ticker": "QQQ",
-    "lastRun": "2026-11-28T03:26:27Z",
+    "lastRun": "2026-12-01T10:05:16Z",
     "mode": "live",
-    "iterations": 2,
+    "iterations": 1,
     "error": null
   },
   "latestRun": {
-    "thought": "Thought: 复盘确认：最近 7 条里 2 胜 3 负 2 过期，且亏损集中在 short trend 的中段追空（conf50 loss）和一次 conf55 的 long swing 逆势抄底。当前 open 的 short trend 已持有 3/20 天、现价与入场基本平水，说明入场位置尚可，但趋势中段继续加码的历史表现不佳。指标上 ADX 32.2 且 EMA60 向下，符合 trend 周期定义，方向仍偏空；然而 RSI 44 不极端、量比 0.45 缩量、价格已偏离 EMA60 近 6%，短线反抽概率不低，此时提高信心度或新开仓风险收益比不佳。因此本轮维持 HOLD，让已有空单继续按 ATR×2 止损跟踪，不提交新建议，等价格反抽至 EMA20（约 664）附近或 MACD 柱转正时再决定是否加仓或止盈。\n\nHOLD：维持现有 short trend 建议继续跟踪（entry 651.03，现价 650.99，持有 3/20 天），本轮不提交新建议。理由：空头结构完整（death cross、-DI 38.2 > +DI 20.7、ADX 32.2、MACD 柱为负），但 RSI 44 不极端、量比 0.45 缩量、价格已低于 EMA60 约 6%，短线反抽风险偏高；叠加近 7 条胜率仅 28.6%，趋势中段追空的历史表现不佳，故不加码、不抬信心度，等待反抽至 EMA20 附近或 MACD 柱转正再重新评估。",
-    "action": "HOLD（观望）",
-    "observation": "Agent 未提交建议，选择观望",
-    "asOfDate": "2026-11-27",
+    "thought": "Thought: 当前结构是明确的空头趋势：EMA20(663.52) 在 EMA60(691.19) 下方且为 death cross，价格低于 EMA20 约 0.81%、低于 EMA60 约 4.78%，ADX=31.5 且 -DI(36.8) 明显高于 +DI(23.6)，趋势强度足够。RSI=46.2 处于中性偏弱区，不极端，顺势做空不算追空。唯一矛盾点是 MACD 柱为正 0.727，说明下跌动能短期在衰减，价格可能处于反弹/震荡修复阶段，量比 0.81 也显示参与度偏低。已有 open short trend（entry 651.03，现价 658.15，浮亏约 1.1%，止损 692.91 尚远，持有 4/20 天），方向与我的判断一致，无需反向覆盖。但近期胜率偏低（近 7 条 28.6%，总 40%），且 MACD 柱转正提示短线反弹风险，此时不宜加码或提高信心，维持原有空头跟踪即可。综合看：趋势方向偏空但短线动能修复，属于持有观察而非新开仓的时点，本轮给出低信心度的空头延续判断，周期按 ADX>=25 且 EMA60 同向定为 trend。",
+    "action": "submit_suggestion(short, trend, conf=45)",
+    "observation": "建议已提交：short trend 信心度 45",
+    "asOfDate": "2026-11-30",
     "indicators": {
-      "price": 650.989990234375,
-      "date": "2026-11-27",
-      "ema20": 664.089831095544,
-      "ema60": 692.3053971592601,
-      "ma20": 663.5130004882812,
-      "ma60": 706.8101155598958,
-      "ema20Pct": -1.9726007307713678,
-      "ema60Pct": -5.967800784800293,
+      "price": 658.1500244140625,
+      "date": "2026-11-30",
+      "ema20": 663.5241352209359,
+      "ema60": 691.1850678078695,
+      "ma20": 661.8960021972656,
+      "ma60": 705.8305674235027,
+      "ema20Pct": -0.8099344879269554,
+      "ema60Pct": -4.779478743454247,
       "emaCross": "death",
-      "rsi": 44.018968041127394,
-      "atr": 21.245669380447353,
-      "atrPct": 3.263593864599716,
-      "adx": 32.22901929561018,
-      "plusDi": 20.718349818638476,
-      "minusDi": 38.21682274653123,
-      "macd": -18.796845016138377,
-      "macdSignal": -17.866719043397758,
-      "macdHist": -0.930125972740619,
-      "volume": 35503700.0,
-      "volumeRatio": 0.4491105754391717
+      "rsi": 46.17042342602506,
+      "atr": 20.49740870176079,
+      "atrPct": 3.114397620817414,
+      "adx": 31.490404881928335,
+      "plusDi": 23.5718856168851,
+      "minusDi": 36.78250923750133,
+      "macd": -16.957596463108302,
+      "macdSignal": -17.684894514470187,
+      "macdHist": 0.7272980513618847,
+      "volume": 50056100.0,
+      "volumeRatio": 0.8058762389340354
     },
     "trace": [
       {
-        "thought": "Thought: 当前结构是明确的空头趋势：EMA20 在 EMA60 下方（death cross），价格同时低于两条均线，-DI 38.2 明显高于 +DI 20.7，ADX 32.2 说明趋势强度足够，MACD 柱为负。唯一需要留意的是 RSI 44 已接近中性偏下、且价格距 EMA60 已 -5.97%，短期有反抽风险，量比 0.45 显示抛压并不激烈，属于缩量下行。我已有 open 的 short trend 建议（entry 651.03，现价 650.99，基本平水，持有 3/20 天），方向与当前结构一致，无需反向覆盖。但近期胜率偏低（近 7 条 28.6%，总 40%），说明我在这种趋势中段追空容易被反抽打止损，因此本轮不新增仓位、不提高信心度，维持原空头跟踪，等价格反弹至 EMA20 附近或 MACD 柱转正再重新评估。\n\n结论：HOLD，维持现有 short trend 建议继续跟踪，本轮不提交新建议。",
-        "action": "get_recent_suggestions({'limit': 7})",
-        "observation": "- short trend conf52 → open（None）\n- short trend conf50 → loss（2026-11-23）\n- short trend conf55 → win（2026-11-20）\n- short swing conf42 → win（2026-10-30）\n- long swing conf55 → loss（2026-10-15）\n- long swing conf55 → expired（2026-10-07）\n- long swing conf62 → expired（2026-08-18）"
-      },
-      {
-        "thought": "Thought: 复盘确认：最近 7 条里 2 胜 3 负 2 过期，且亏损集中在 short trend 的中段追空（conf50 loss）和一次 conf55 的 long swing 逆势抄底。当前 open 的 short trend 已持有 3/20 天、现价与入场基本平水，说明入场位置尚可，但趋势中段继续加码的历史表现不佳。指标上 ADX 32.2 且 EMA60 向下，符合 trend 周期定义，方向仍偏空；然而 RSI 44 不极端、量比 0.45 缩量、价格已偏离 EMA60 近 6%，短线反抽概率不低，此时提高信心度或新开仓风险收益比不佳。因此本轮维持 HOLD，让已有空单继续按 ATR×2 止损跟踪，不提交新建议，等价格反抽至 EMA20（约 664）附近或 MACD 柱转正时再决定是否加仓或止盈。\n\nHOLD：维持现有 short trend 建议继续跟踪（entry 651.03，现价 650.99，持有 3/20 天），本轮不提交新建议。理由：空头结构完整（death cross、-DI 38.2 > +DI 20.7、ADX 32.2、MACD 柱为负），但 RSI 44 不极端、量比 0.45 缩量、价格已低于 EMA60 约 6%，短线反抽风险偏高；叠加近 7 条胜率仅 28.6%，趋势中段追空的历史表现不佳，故不加码、不抬信心度，等待反抽至 EMA20 附近或 MACD 柱转正再重新评估。",
-        "action": "HOLD（观望）",
-        "observation": "Agent 未提交建议，选择观望"
+        "thought": "Thought: 当前结构是明确的空头趋势：EMA20(663.52) 在 EMA60(691.19) 下方且为 death cross，价格低于 EMA20 约 0.81%、低于 EMA60 约 4.78%，ADX=31.5 且 -DI(36.8) 明显高于 +DI(23.6)，趋势强度足够。RSI=46.2 处于中性偏弱区，不极端，顺势做空不算追空。唯一矛盾点是 MACD 柱为正 0.727，说明下跌动能短期在衰减，价格可能处于反弹/震荡修复阶段，量比 0.81 也显示参与度偏低。已有 open short trend（entry 651.03，现价 658.15，浮亏约 1.1%，止损 692.91 尚远，持有 4/20 天），方向与我的判断一致，无需反向覆盖。但近期胜率偏低（近 7 条 28.6%，总 40%），且 MACD 柱转正提示短线反弹风险，此时不宜加码或提高信心，维持原有空头跟踪即可。综合看：趋势方向偏空但短线动能修复，属于持有观察而非新开仓的时点，本轮给出低信心度的空头延续判断，周期按 ADX>=25 且 EMA60 同向定为 trend。",
+        "action": "submit_suggestion(short, trend, conf=45)",
+        "observation": "建议已提交：short trend 信心度 45"
       }
     ]
   },
@@ -69,7 +64,7 @@ export const agentData = {
     "resolvedAt": null,
     "resolvedPrice": null,
     "resolution": null,
-    "daysOpen": 3,
+    "daysOpen": 4,
     "maxDays": 20
   },
   "winRate": {
@@ -150,7 +145,7 @@ export const agentData = {
       "resolvedAt": null,
       "resolvedPrice": null,
       "resolution": null,
-      "daysOpen": 3,
+      "daysOpen": 4,
       "maxDays": 20
     },
     {
