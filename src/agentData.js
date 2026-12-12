@@ -1,48 +1,43 @@
 export const agentData = {
   "agent": {
     "ticker": "QQQ",
-    "lastRun": "2026-12-11T11:01:41Z",
+    "lastRun": "2026-12-12T11:20:26Z",
     "mode": "live",
-    "iterations": 2,
+    "iterations": 1,
     "error": null
   },
   "latestRun": {
-    "thought": "Thought: 复盘显示我的空头方向近期表现相对更好（short trend 有 win，long swing 连续 loss/expired），说明顺着下行结构做空是有效方向，但胜率整体仍偏低，不宜高信心。当前 open 的 short trend 已浮盈、趋势结构未破坏（EMA 空头排列、-DI 主导、ADX>25），因此维持空头方向合理；但 RSI 40 偏低、MACD 柱转正提示反弹风险，追空需谨慎。我选择提交一条 short trend 覆盖判断，信心度适中（约 52），周期用 trend（ADX>=25 且 EMA60 向下同向）。止损止盈由系统按 ATR 计算。",
-    "action": "submit_suggestion(short, trend, conf=52)",
-    "observation": "建议已提交：short trend 信心度 52",
-    "asOfDate": "2026-12-10",
+    "thought": "Thought: 当前结构仍是空头排列：EMA20(656) 低于 EMA60(681)，death cross，价格低于 EMA20 约 2.36%、低于 EMA60 约 5.97%，ADX=25.5 且 -DI(32.1) 明显高于 +DI(19.9)，说明下行趋势有实质强度，符合 trend 周期的空头跟踪条件。但需注意两点：RSI=43 已不算高位，MACD 柱转正 0.765，说明下行动能在衰减、可能出现反弹修复；且已有 open short trend 建议（entry 651.03，已持有 13/20 天，价格 640.57 已浮盈约 1.6%），趋势仍在但接近周期尾声。我的近期胜率偏低（近 7 条 28.6%），不宜加码激进。综合看：维持空头方向判断不变，但信心度不宜高，且不重复开新仓覆盖，优先让现有 open 建议继续跟踪。为遵守单条 open 原则并避免在动能衰减处追空，本轮选择 HOLD，不提交新建议。\n\nHOLD：维持现有 short trend 建议继续持有，不新增下单。理由：空头结构（EMA 空排、-DI 主导、ADX>25）仍成立，但 RSI 回落至 43、MACD 柱转正显示下行动能减弱，且已有浮盈空单处于持有后段，此时追空性价比低；自身近期胜率仅 28.6%，信心不足，选择观望等待反弹至 EMA20 附近或动能重新转弱再评估。",
+    "action": "HOLD（观望）",
+    "observation": "Agent 未提交建议，选择观望",
+    "asOfDate": "2026-12-11",
     "indicators": {
-      "price": 632.5999755859375,
-      "date": "2026-12-10",
-      "ema20": 657.65677626266,
-      "ema60": 682.6081484258108,
-      "ma20": 653.7489959716797,
-      "ma60": 698.3857126871745,
-      "ema20Pct": -3.8100117844319215,
-      "ema60Pct": -7.326043932408233,
+      "price": 640.5700073242188,
+      "date": "2026-12-11",
+      "ema20": 656.029464935043,
+      "ema60": 681.2270832834074,
+      "ma20": 651.3689971923828,
+      "ma60": 697.1256510416666,
+      "ema20Pct": -2.3565187902581552,
+      "ema60Pct": -5.968211915948485,
       "emaCross": "death",
-      "rsi": 40.09730640824453,
-      "atr": 17.92965816542387,
-      "atrPct": 2.8342805655053587,
-      "adx": 25.621274280984522,
-      "plusDi": 21.096937900138123,
-      "minusDi": 33.92628962695032,
-      "macd": -10.762502562501822,
-      "macdSignal": -11.819294276289455,
-      "macdHist": 1.0567917137876321,
-      "volume": 57969800.0,
-      "volumeRatio": 1.2670230167535248
+      "rsi": 43.01743537397665,
+      "atr": 17.620399516619123,
+      "atrPct": 2.7507375173906192,
+      "adx": 25.45662939961756,
+      "plusDi": 19.933841450110272,
+      "minusDi": 32.05589745433903,
+      "macd": -10.863205912279,
+      "macdSignal": -11.6280765417797,
+      "macdHist": 0.7648706295007006,
+      "volume": 54839500.0,
+      "volumeRatio": 1.18696979259873
     },
     "trace": [
       {
-        "thought": "Thought: 当前结构仍是空头排列：EMA20(657.66) 低于 EMA60(682.61)，death cross，价格同时低于两条均线（-3.81% / -7.33%），ADX=25.6 且 -DI(33.9) 明显高于 +DI(21.1)，说明下行趋势有强度。但有两个细节需要警惕：RSI=40.1 已接近超卖区边缘，MACD 柱转正为 +1.057，说明下行动能在衰减、可能出现反弹；价格已从入场 651 跌到 632.6，现有 short 建议浮盈约 18 点，距目标 588 还有空间但已持有 12/20 天。历史胜率偏低（总 40%，近 7 条 28.6%），不宜加码激进。综合看：趋势方向仍偏空，但短线动能转弱、追空性价比下降，我倾向维持空头判断但降低信心度，不新开反向多单。先复盘最近结算记录以校准。",
-        "action": "get_recent_suggestions({'limit': 7})",
-        "observation": "- short trend conf52 → open（None）\n- short trend conf50 → loss（2026-11-23）\n- short trend conf55 → win（2026-11-20）\n- short swing conf42 → win（2026-10-30）\n- long swing conf55 → loss（2026-10-15）\n- long swing conf55 → expired（2026-10-07）\n- long swing conf62 → expired（2026-08-18）"
-      },
-      {
-        "thought": "Thought: 复盘显示我的空头方向近期表现相对更好（short trend 有 win，long swing 连续 loss/expired），说明顺着下行结构做空是有效方向，但胜率整体仍偏低，不宜高信心。当前 open 的 short trend 已浮盈、趋势结构未破坏（EMA 空头排列、-DI 主导、ADX>25），因此维持空头方向合理；但 RSI 40 偏低、MACD 柱转正提示反弹风险，追空需谨慎。我选择提交一条 short trend 覆盖判断，信心度适中（约 52），周期用 trend（ADX>=25 且 EMA60 向下同向）。止损止盈由系统按 ATR 计算。",
-        "action": "submit_suggestion(short, trend, conf=52)",
-        "observation": "建议已提交：short trend 信心度 52"
+        "thought": "Thought: 当前结构仍是空头排列：EMA20(656) 低于 EMA60(681)，death cross，价格低于 EMA20 约 2.36%、低于 EMA60 约 5.97%，ADX=25.5 且 -DI(32.1) 明显高于 +DI(19.9)，说明下行趋势有实质强度，符合 trend 周期的空头跟踪条件。但需注意两点：RSI=43 已不算高位，MACD 柱转正 0.765，说明下行动能在衰减、可能出现反弹修复；且已有 open short trend 建议（entry 651.03，已持有 13/20 天，价格 640.57 已浮盈约 1.6%），趋势仍在但接近周期尾声。我的近期胜率偏低（近 7 条 28.6%），不宜加码激进。综合看：维持空头方向判断不变，但信心度不宜高，且不重复开新仓覆盖，优先让现有 open 建议继续跟踪。为遵守单条 open 原则并避免在动能衰减处追空，本轮选择 HOLD，不提交新建议。\n\nHOLD：维持现有 short trend 建议继续持有，不新增下单。理由：空头结构（EMA 空排、-DI 主导、ADX>25）仍成立，但 RSI 回落至 43、MACD 柱转正显示下行动能减弱，且已有浮盈空单处于持有后段，此时追空性价比低；自身近期胜率仅 28.6%，信心不足，选择观望等待反弹至 EMA20 附近或动能重新转弱再评估。",
+        "action": "HOLD（观望）",
+        "observation": "Agent 未提交建议，选择观望"
       }
     ]
   },
@@ -69,7 +64,7 @@ export const agentData = {
     "resolvedAt": null,
     "resolvedPrice": null,
     "resolution": null,
-    "daysOpen": 12,
+    "daysOpen": 13,
     "maxDays": 20
   },
   "winRate": {
@@ -150,7 +145,7 @@ export const agentData = {
       "resolvedAt": null,
       "resolvedPrice": null,
       "resolution": null,
-      "daysOpen": 12,
+      "daysOpen": 13,
       "maxDays": 20
     },
     {
