@@ -1,46 +1,46 @@
 export const agentData = {
   "agent": {
     "ticker": "QQQ",
-    "lastRun": "2026-12-17T01:52:41Z",
+    "lastRun": "2026-12-18T00:53:40Z",
     "mode": "live",
     "iterations": 2,
     "error": null
   },
   "latestRun": {
-    "thought": "Thought: 复盘结果印证了我的谨慎：近期 7 条里 2 胜 3 负 2 过期，胜率 28.6%，且两次高信心度（55、62）的 long 都以 loss/expired 收场，说明我在逆势抄底上吃过亏；而顺势的 short 反而是唯一稳定盈利的方向。当前结构仍是空头排列（EMA20<EMA60、death cross、-DI 主导、MACD 柱负），ADX 24.8 接近趋势门槛，价格已远离均线但 RSI 39.3 未超卖，追空的性价比一般。已有 open 的 short trend 浮盈约 4%、持有 15/20 天，方向正确，无需覆盖或重复下单。本轮维持原空头跟踪，不新增建议。\n\nHOLD：维持现有 short trend 跟踪，不重复下单。理由：趋势结构仍偏空（EMA20 651 低于 EMA60 678，death cross，-DI 30.3 压过 +DI 19.3，MACD 柱 -0.571），但 ADX 24.8 仅中等、RSI 39.3 未超卖、价格已低于 EMA20 3.78%，此处追空的赔率不佳；叠加我近 7 条胜率仅 28.6%，不宜在浮盈持仓上再加信心度。等价格反弹至 EMA20 附近或 ADX 重新走强再考虑加仓或调整。",
+    "thought": "Thought: 复盘结果印证了我的问题：高信心度（62、65）反而 expired/loss，低信心度（42）才赢，说明我在方向不明时给的信心度偏高，且震荡市里趋势单容易被磨。当前状态正是典型震荡修复：EMA 空头排列但价格站上 EMA20、+DI 略超 -DI、ADX 22.9 处于无趋势区间、RSI 中性、MACD 柱刚转正。此时追空（价格已反弹 2.4% 到 EMA20 上方）风险大，追多则要面对 EMA60 压制和 death cross。已有 open 的 short trend 已持有 17/20 天，接近到期，让它自然走完即可，本轮不重复下单，也不反向覆盖——信号矛盾，选择 HOLD。\n\nHOLD。理由：中期均线仍空头排列（EMA20 651.63 < EMA60 676.29，death cross），但价格已反弹至 EMA20 上方 2.42%、逼近 EMA60，+DI 27.2 反超 -DI 25.1，MACD 柱转正 +2.19，短线多头动能占优；ADX 22.9 未达 25，属无趋势区间，RSI 53.3 中性。多空信号相互抵消，既不宜在反弹高位追空，也不宜在 EMA60 压制下追多。现有 short trend 已持有 17/20 天，接近到期，本轮不新增或覆盖建议，等其自然结算后再评估。结合我近 7 条仅 28.6% 的胜率，此时出手性价比低。",
     "action": "HOLD（观望）",
     "observation": "Agent 未提交建议，选择观望",
-    "asOfDate": "2026-12-15",
+    "asOfDate": "2026-12-17",
     "indicators": {
-      "price": 626.530029296875,
-      "date": "2026-12-15",
-      "ema20": 651.132194122621,
-      "ema60": 677.8631898848182,
-      "ma20": 647.2034973144531,
-      "ma60": 693.7283345540365,
-      "ema20Pct": -3.7783671346333203,
-      "ema60Pct": -7.572790697878973,
+      "price": 667.3900146484375,
+      "date": "2026-12-17",
+      "ema20": 651.6299836424512,
+      "ema60": 676.2874902893358,
+      "ma20": 646.6969970703125,
+      "ma60": 690.6893341064454,
+      "ema20Pct": 2.418555223301966,
+      "ema60Pct": -1.3156351061723304,
       "emaCross": "death",
-      "rsi": 39.27995018073748,
-      "atr": 17.335544131989582,
-      "atrPct": 2.766913527104909,
-      "adx": 24.754053880548597,
-      "plusDi": 19.337368944104536,
-      "minusDi": 30.31918724394442,
-      "macd": -12.319992179015571,
-      "macdSignal": -11.748832961846134,
-      "macdHist": -0.5711592171694377,
-      "volume": 42917000.0,
-      "volumeRatio": 0.8927973345681924
+      "rsi": 53.30250446132165,
+      "atr": 18.021103090602065,
+      "atrPct": 2.7002356485802506,
+      "adx": 22.905949622528052,
+      "plusDi": 27.23956144153452,
+      "minusDi": 25.148048847607274,
+      "macd": -9.020570404479372,
+      "macdSignal": -11.214252981001945,
+      "macdHist": 2.1936825765225727,
+      "volume": 58032734.0,
+      "volumeRatio": 1.186639551516121
     },
     "trace": [
       {
-        "thought": "Thought: 结构明显偏空：EMA20 在 EMA60 下方且为 death cross，价格低于 EMA20 3.78%、低于 EMA60 7.57%，-DI(30.3) 明显压过 +DI(19.3)，ADX 24.8 说明趋势仍在但强度中等偏弱，MACD 柱为负。RSI 39.3 尚未进入超卖，说明下行还有空间，但也意味着追空的位置已经不便宜。当前 open 的 short trend 已持有 15/20 天，入场 651、目标 588，现价 626 已浮盈约 4%，方向与结构一致，没有反向理由。我的近期胜率偏低（近 7 条 28.6%），不宜加码信心度，维持原空头跟踪即可，不重复下单。",
-        "action": "get_recent_suggestions({'limit': 7})",
-        "observation": "- short trend conf52 → open（None）\n- short trend conf50 → loss（2026-11-23）\n- short trend conf55 → win（2026-11-20）\n- short swing conf42 → win（2026-10-30）\n- long swing conf55 → loss（2026-10-15）\n- long swing conf55 → expired（2026-10-07）\n- long swing conf62 → expired（2026-08-18）"
+        "thought": "Thought: 先看结构。EMA20=651.63 低于 EMA60=676.29，仍是 death cross，中期均线空头排列；但价格已反弹到 EMA20 上方 +2.42%，距 EMA60 仅 -1.32%，说明空头动能正在被修复。ADX=22.9 刚过 20 但未到 25，+DI=27.2 已反超 -DI=25.1，方向性偏多但趋势强度不足；RSI=53.3 中性，MACD 柱 +2.19 转正，短线动能向上。当前 open 的 short trend 已持有 17/20 天，接近到期，且价格从入场 651 反弹到 667，浮亏中，趋势跟踪的空单逻辑（EMA60 压制）尚未被破坏但已被削弱。我的近期胜率仅 28.6%，信心度需要保守。综合看：中期空头结构未反转，但短线多头动能占优、ADX 不足以支撑追空，也不足以确认转多。先复盘最近结算记录校准一下。",
+        "action": "get_recent_suggestions({'limit': 8})",
+        "observation": "- short trend conf52 → open（None）\n- short trend conf50 → loss（2026-11-23）\n- short trend conf55 → win（2026-11-20）\n- short swing conf42 → win（2026-10-30）\n- long swing conf55 → loss（2026-10-15）\n- long swing conf55 → expired（2026-10-07）\n- long swing conf62 → expired（2026-08-18）\n- short swing conf65 → loss（2026-08-04）"
       },
       {
-        "thought": "Thought: 复盘结果印证了我的谨慎：近期 7 条里 2 胜 3 负 2 过期，胜率 28.6%，且两次高信心度（55、62）的 long 都以 loss/expired 收场，说明我在逆势抄底上吃过亏；而顺势的 short 反而是唯一稳定盈利的方向。当前结构仍是空头排列（EMA20<EMA60、death cross、-DI 主导、MACD 柱负），ADX 24.8 接近趋势门槛，价格已远离均线但 RSI 39.3 未超卖，追空的性价比一般。已有 open 的 short trend 浮盈约 4%、持有 15/20 天，方向正确，无需覆盖或重复下单。本轮维持原空头跟踪，不新增建议。\n\nHOLD：维持现有 short trend 跟踪，不重复下单。理由：趋势结构仍偏空（EMA20 651 低于 EMA60 678，death cross，-DI 30.3 压过 +DI 19.3，MACD 柱 -0.571），但 ADX 24.8 仅中等、RSI 39.3 未超卖、价格已低于 EMA20 3.78%，此处追空的赔率不佳；叠加我近 7 条胜率仅 28.6%，不宜在浮盈持仓上再加信心度。等价格反弹至 EMA20 附近或 ADX 重新走强再考虑加仓或调整。",
+        "thought": "Thought: 复盘结果印证了我的问题：高信心度（62、65）反而 expired/loss，低信心度（42）才赢，说明我在方向不明时给的信心度偏高，且震荡市里趋势单容易被磨。当前状态正是典型震荡修复：EMA 空头排列但价格站上 EMA20、+DI 略超 -DI、ADX 22.9 处于无趋势区间、RSI 中性、MACD 柱刚转正。此时追空（价格已反弹 2.4% 到 EMA20 上方）风险大，追多则要面对 EMA60 压制和 death cross。已有 open 的 short trend 已持有 17/20 天，接近到期，让它自然走完即可，本轮不重复下单，也不反向覆盖——信号矛盾，选择 HOLD。\n\nHOLD。理由：中期均线仍空头排列（EMA20 651.63 < EMA60 676.29，death cross），但价格已反弹至 EMA20 上方 2.42%、逼近 EMA60，+DI 27.2 反超 -DI 25.1，MACD 柱转正 +2.19，短线多头动能占优；ADX 22.9 未达 25，属无趋势区间，RSI 53.3 中性。多空信号相互抵消，既不宜在反弹高位追空，也不宜在 EMA60 压制下追多。现有 short trend 已持有 17/20 天，接近到期，本轮不新增或覆盖建议，等其自然结算后再评估。结合我近 7 条仅 28.6% 的胜率，此时出手性价比低。",
         "action": "HOLD（观望）",
         "observation": "Agent 未提交建议，选择观望"
       }
@@ -69,7 +69,7 @@ export const agentData = {
     "resolvedAt": null,
     "resolvedPrice": null,
     "resolution": null,
-    "daysOpen": 15,
+    "daysOpen": 17,
     "maxDays": 20
   },
   "winRate": {
@@ -150,7 +150,7 @@ export const agentData = {
       "resolvedAt": null,
       "resolvedPrice": null,
       "resolution": null,
-      "daysOpen": 15,
+      "daysOpen": 17,
       "maxDays": 20
     },
     {
