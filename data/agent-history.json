@@ -195,13 +195,13 @@
       "qualityFlags": [
         "atr_too_wide"
       ],
-      "status": "open",
-      "resolvedAt": null,
-      "resolvedPrice": null,
-      "resolution": null,
-      "daysOpen": 19,
+      "status": "expired",
+      "resolvedAt": "2026-12-22",
+      "resolvedPrice": 669.19,
+      "resolution": "expired",
+      "daysOpen": 20,
       "maxDays": 20
     }
   ],
-  "updatedAt": "2026-12-23T01:34:11Z"
+  "updatedAt": "2026-12-24T01:41:40Z"
 }

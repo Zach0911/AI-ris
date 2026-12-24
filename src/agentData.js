@@ -1,82 +1,57 @@
 export const agentData = {
   "agent": {
     "ticker": "QQQ",
-    "lastRun": "2026-12-23T01:34:11Z",
+    "lastRun": "2026-12-24T01:41:40Z",
     "mode": "live",
     "iterations": 1,
     "error": null
   },
   "latestRun": {
-    "thought": "Thought: 当前结构偏多但趋势质量存疑。价格 677.99 已站上 EMA60（675.26）且高出 EMA20 3.45%，MACD 柱为正 5.5，+DI 30.7 明显高于 -DI 22.8，ADX 21.6 刚过 20 门槛，说明多头动能正在修复；但 EMA20 仍在 EMA60 下方（death cross 尚未修复），量比 0.84 显示上攻缺乏成交量配合，RSI 56.5 属中性偏多、不极端。我现有的 short trend 建议已持有 19/20 天、entry 651.03，价格已反向突破至 678 上方，接近止损 692.91，这笔空单基本已被证伪，应主动覆盖。历史胜率仅 40%、近 7 条 28.6%，说明我在这种“均线未修复但价格先行”的过渡结构里判断偏差较大，信心度需保守。方向上倾向 long，但 ADX 未达 25 且 EMA60 尚未转向上，周期用 swing 而非 trend，信心度给中等偏低。",
-    "action": "submit_suggestion(long, swing, conf=55)",
-    "observation": "建议已提交：long swing 信心度 55",
-    "asOfDate": "2026-12-21",
+    "thought": "Thought: 结构上仍是空头排列（EMA20 656.69 低于 EMA60 675.06，death cross），但价格已站上 EMA20 上方 1.9%，MACD 柱转正 5.5，RSI 53.4 中性，ADX 20.5 刚过 20 门槛且 +DI 28.8 略高于 -DI 25.4，说明空头趋势正在钝化、短期动能偏多。这是典型的趋势与动能背离的震荡过渡区，量比 0.74 显示参与度不足，突破缺乏确认。我近 8 条胜率仅 25%，此前连续做空 trend 已两次吃亏（一次 loss 一次 expired），此时再顺势做空容易被反弹打脸，追多又违背 EMA60 之下的主结构。信号矛盾、无清晰优势，选择观望。\n\nHOLD：EMA20/EMA60 仍为 death cross 且价格在 EMA60 下方，主结构偏空；但 MACD 柱转正、+DI 反超 -DI、价格收复 EMA20，短期动能偏多，ADX 20.5 处于趋势临界且量能萎缩，方向不明。等价格明确站上 EMA60 或重新跌破 EMA20 再定方向，本轮不出建议。",
+    "action": "HOLD（观望）",
+    "observation": "Agent 未提交建议，选择观望",
+    "asOfDate": "2026-12-22",
     "indicators": {
-      "price": 677.989990234375,
-      "date": "2026-12-21",
-      "ema20": 655.373053587824,
-      "ema60": 675.2579637733096,
-      "ma20": 650.7405181884766,
-      "ma60": 687.3476918538412,
-      "ema20Pct": 3.4510019175697293,
-      "ema60Pct": 0.4045900393086832,
+      "price": 669.1900024414062,
+      "date": "2026-12-22",
+      "ema20": 656.6889534753822,
+      "ema60": 675.0594484986664,
+      "ma20": 651.705224609375,
+      "ma60": 686.2467437744141,
+      "ema20Pct": 1.9036484320110736,
+      "ema60Pct": -0.8694709881202023,
       "emaCross": "death",
-      "rsi": 56.51679525689781,
-      "atr": 17.10213561763961,
-      "atrPct": 2.522476122653014,
-      "adx": 21.56240381140009,
-      "plusDi": 30.69841567545012,
-      "minusDi": 22.809143744746137,
-      "macd": -3.258682362570312,
-      "macdSignal": -8.756731907017935,
-      "macdHist": 5.498049544447623,
-      "volume": 43646000.0,
-      "volumeRatio": 0.8367397096505923
+      "rsi": 53.35647829070693,
+      "atr": 16.925554833946805,
+      "atrPct": 2.5292599668550477,
+      "adx": 20.46514714492146,
+      "plusDi": 28.803065540556794,
+      "minusDi": 25.43958237132029,
+      "macd": -1.8718685168607863,
+      "macdSignal": -7.379759211400395,
+      "macdHist": 5.507890694539609,
+      "volume": 38047300.0,
+      "volumeRatio": 0.7432849548449209
     },
     "trace": [
       {
-        "thought": "Thought: 当前结构偏多但趋势质量存疑。价格 677.99 已站上 EMA60（675.26）且高出 EMA20 3.45%，MACD 柱为正 5.5，+DI 30.7 明显高于 -DI 22.8，ADX 21.6 刚过 20 门槛，说明多头动能正在修复；但 EMA20 仍在 EMA60 下方（death cross 尚未修复），量比 0.84 显示上攻缺乏成交量配合，RSI 56.5 属中性偏多、不极端。我现有的 short trend 建议已持有 19/20 天、entry 651.03，价格已反向突破至 678 上方，接近止损 692.91，这笔空单基本已被证伪，应主动覆盖。历史胜率仅 40%、近 7 条 28.6%，说明我在这种“均线未修复但价格先行”的过渡结构里判断偏差较大，信心度需保守。方向上倾向 long，但 ADX 未达 25 且 EMA60 尚未转向上，周期用 swing 而非 trend，信心度给中等偏低。",
-        "action": "submit_suggestion(long, swing, conf=55)",
-        "observation": "建议已提交：long swing 信心度 55"
+        "thought": "Thought: 结构上仍是空头排列（EMA20 656.69 低于 EMA60 675.06，death cross），但价格已站上 EMA20 上方 1.9%，MACD 柱转正 5.5，RSI 53.4 中性，ADX 20.5 刚过 20 门槛且 +DI 28.8 略高于 -DI 25.4，说明空头趋势正在钝化、短期动能偏多。这是典型的趋势与动能背离的震荡过渡区，量比 0.74 显示参与度不足，突破缺乏确认。我近 8 条胜率仅 25%，此前连续做空 trend 已两次吃亏（一次 loss 一次 expired），此时再顺势做空容易被反弹打脸，追多又违背 EMA60 之下的主结构。信号矛盾、无清晰优势，选择观望。\n\nHOLD：EMA20/EMA60 仍为 death cross 且价格在 EMA60 下方，主结构偏空；但 MACD 柱转正、+DI 反超 -DI、价格收复 EMA20，短期动能偏多，ADX 20.5 处于趋势临界且量能萎缩，方向不明。等价格明确站上 EMA60 或重新跌破 EMA20 再定方向，本轮不出建议。",
+        "action": "HOLD（观望）",
+        "observation": "Agent 未提交建议，选择观望"
       }
     ]
   },
-  "currentSuggestion": {
-    "id": "2040d7378576",
-    "ticker": "QQQ",
-    "createdAt": "2026-11-24T05:25:59Z",
-    "issuedAtClose": "2026-11-23",
-    "direction": "short",
-    "horizon": "trend",
-    "entry": 651.03,
-    "stop": 692.91,
-    "target": 588.22,
-    "sizePct": 25.0,
-    "atr": 20.9379,
-    "confidence": 52,
-    "reasoning": "EMA20 低于 EMA60 呈 death cross，价格双双跌破两均线，ADX31.4 且 -DI35.2 主导、MACD 柱为负，空头趋势结构完整；RSI42 偏低与近期胜率不佳故信心度压至 52。",
-    "thought": "Thought: 当前结构是明确的空头排列：EMA20(672) 低于 EMA60(697.68)，death cross，价格同时跌破两条均线（-3.12% / -6.69%）。ADX=31.4 且 -DI=35.2 明显高于 +DI=19.2，说明下跌趋势有强度而非震荡。MACD 柱 -3.263 仍为负，动能向下。唯一让我犹豫的是 RSI=42.2 已接近 40 下沿，短线有一定超卖修复风险，且近 7 条胜率仅 28.6%、总体 40%，我的空头信号近期表现不稳（short trend conf50 曾亏损）。但趋势跟踪的核心是顺大方向，当前没有反转证据（价格未收复 EMA20、DI 未交叉、MACD 柱未转正），因此维持偏空，但把信心度压到中等偏低以反映近期胜率不佳，并因 ADX>25 且 EMA60 同向向下选择 trend 周期。",
-    "quality": "medium",
-    "qualityFlags": [
-      "atr_too_wide"
-    ],
-    "status": "open",
-    "resolvedAt": null,
-    "resolvedPrice": null,
-    "resolution": null,
-    "daysOpen": 19,
-    "maxDays": 20
-  },
+  "currentSuggestion": null,
   "winRate": {
-    "total": 7,
+    "total": 8,
     "wins": 2,
     "losses": 3,
-    "expired": 2,
+    "expired": 3,
     "decided": 5,
     "winRate": 40.0,
     "recent10": {
-      "winRate": 28.6,
-      "count": 7,
+      "winRate": 25.0,
+      "count": 8,
       "wins": 2
     },
     "byDirection": {
@@ -141,11 +116,11 @@ export const agentData = {
       "qualityFlags": [
         "atr_too_wide"
       ],
-      "status": "open",
-      "resolvedAt": null,
-      "resolvedPrice": null,
-      "resolution": null,
-      "daysOpen": 19,
+      "status": "expired",
+      "resolvedAt": "2026-12-22",
+      "resolvedPrice": 669.19,
+      "resolution": "expired",
+      "daysOpen": 20,
       "maxDays": 20
     },
     {
