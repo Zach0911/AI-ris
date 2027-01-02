@@ -1,41 +1,41 @@
 export const agentData = {
   "agent": {
     "ticker": "QQQ",
-    "lastRun": "2027-01-01T01:59:23Z",
+    "lastRun": "2027-01-02T02:07:30Z",
     "mode": "mock",
     "iterations": 1,
-    "error": "LLM 调用失败: Error code: 401 - Authentication Fails, Your api key: ****8ccb is invalid (request_id: 2a08b848-2ac6-47eb-9b39-8ceccc2652ce)"
+    "error": "LLM 调用失败: Error code: 401 - Authentication Fails, Your api key: ****8ccb is invalid (request_id: b7af11d4-6977-435e-b838-272b45c4fb1b)"
   },
   "latestRun": {
-    "thought": "规则降级：趋势不明确（EMAdeath，ADX=17，RSI=52），观望",
+    "thought": "规则降级：趋势不明确（EMAdeath，ADX=16，RSI=49），观望",
     "action": "HOLD（规则降级）",
     "observation": "未提交建议，观望",
-    "asOfDate": "2026-12-30",
+    "asOfDate": "2026-12-31",
     "indicators": {
-      "price": 669.6300048828125,
-      "date": "2026-12-30",
-      "ema20": 664.205147287107,
-      "ema60": 675.2135927665498,
-      "ma20": 658.4854217529297,
-      "ma60": 680.6150807698567,
-      "ema20Pct": 0.816744287192428,
-      "ema60Pct": -0.8269365343875457,
+      "price": 662.52001953125,
+      "date": "2026-12-31",
+      "ema20": 664.0446589311914,
+      "ema60": 674.7974105013848,
+      "ma20": 658.3564575195312,
+      "ma60": 679.0181386311849,
+      "ema20Pct": -0.2295989252282138,
+      "ema60Pct": -1.8194188031949499,
       "emaCross": "death",
-      "rsi": 52.15797575789853,
-      "atr": 14.469333989336416,
-      "atrPct": 2.160795347255773,
-      "adx": 17.05153833234244,
-      "plusDi": 28.274268962169234,
-      "minusDi": 27.136685966130198,
-      "macd": 3.140618805192048,
-      "macdSignal": -0.7957459756453649,
-      "macdHist": 3.9363647808374127,
-      "volume": 30053700.0,
-      "volumeRatio": 1.1337784390566314
+      "rsi": 49.21702787951198,
+      "atr": 14.340098287610646,
+      "atrPct": 2.164477731217335,
+      "adx": 16.233583984149277,
+      "plusDi": 26.491290401827737,
+      "minusDi": 29.634426576294846,
+      "macd": 2.512788823339747,
+      "macdSignal": -0.13403903295354158,
+      "macdHist": 2.6468278562932888,
+      "volume": 34248100.0,
+      "volumeRatio": 1.258127772626617
     },
     "trace": [
       {
-        "thought": "规则降级：趋势不明确（EMAdeath，ADX=17，RSI=52），观望",
+        "thought": "规则降级：趋势不明确（EMAdeath，ADX=16，RSI=49），观望",
         "action": "HOLD（规则降级）",
         "observation": "未提交建议，观望"
       }
